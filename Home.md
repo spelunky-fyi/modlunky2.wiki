@@ -20,6 +20,8 @@ Note: It may pop with a warning that the file can harm your computer. The file i
 
 ## Extracting with Modlunky 2
 
+Note: This must be done each time Spelunky 2 is updated to not cause any issues or errors when repacking.
+
 * Head to your Spelunky 2 folder where you have just copied the file to
 * Double click on ```modlunky2.exe``` and wait for the window to pop up
 * Copy the address in the window which should be ```http://127.0.0.1:8040/``` and open it in your browser to see the main Modlunky 2 page

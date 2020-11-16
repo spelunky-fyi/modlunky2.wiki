@@ -35,7 +35,9 @@ Note: Keep this window open!
 
 ## Editing files for repacking
 
-Note: Never directly edit the files in ```Mods/Extracted/```. The best option would be to create a folder to put anything you want to edit, and place it in there before repacking.
+Make a custom folder and copy the file you want to edit from ```Mods/Extracted/Data/``` to that custom folder
+
+Note: Never directly edit the files in ```Mods/Extracted/```.
 
 For image editing there are many programs you can use such as ```GIMP``` or ```Paint.net``` or even ```Adobe Photoshop```
 

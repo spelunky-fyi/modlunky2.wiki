@@ -1,6 +1,6 @@
 # How to use Modlunky 2
 
-## Create a backup of the Spel2.exe
+## Create a backup of the Spel2.exe and Savgame.sav just in case
 
 Step 1:
 * Head to your Spelunky 2 game folder, for me that's in ```C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2```

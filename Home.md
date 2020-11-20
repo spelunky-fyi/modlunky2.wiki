@@ -99,3 +99,10 @@ You can now do the following
 * Wait for the ```Repacking complete!``` message
 * You can either leave the window running or close it
 * Start the game and enjoy your edited game!
+
+
+## Disclaimer:
+You are strongly discouraged from using any modding tools in your actual online Steam installation as to prevent unlocking achievements, corrupting your savefile and cheating in the leaderboards. You should make a copy of your game somewhere else and install Mr. Goldbergs Steam Emulator in the game directory. (TL;DR: Copy the steam_api64.dll from the zip to the offline game directory and create steam_appid.txt with the text 418530 in it.) Also block the modded installation in your firewall. If you break anything using this tool you get to keep both pieces. Do not report modding related bugs to Blitworks.
+
+
+

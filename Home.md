@@ -1,3 +1,7 @@
+## Disclaimer:
+You are strongly discouraged from using any modding tools in your actual online Steam installation as to prevent unlocking achievements, corrupting your savefile and cheating in the leaderboards. You should make a copy of your game somewhere else and install Mr. Goldbergs Steam Emulator in the game directory. (TL;DR: Copy the steam_api64.dll from the zip to the offline game directory and create steam_appid.txt with the text 418530 in it.) Also block the modded installation in your firewall. If you break anything using this tool you get to keep both pieces. Do not report modding related bugs to Blitworks.
+
+
 # How to use Modlunky 2
 
 ## Create a backup of the Spel2.exe and Savgame.sav just in case
@@ -76,14 +80,12 @@ Note: You MUST put the files you edited in ```Mods/Overrides``` otherwise errors
 
 Step 1:
 
-* If you have edited an image file you copied from ```Mods/Extracted/Data/Textures/``` then you will place it in ```Mods/Overrides/Data/Textures/```
+* Stick the file you edited in ```Mods/Overrides```
 
-* If you have edited a level file you copied from ```Mods/Extracted/Data/Levels/``` then you will place it in ```Mods/Overrides/Data/Levels/```
-
-* If you have edited a string file you copied from ```Mods/Extracted/``` then you will place it in ```Mods/Overrides/```
+If you have left the window open from extracting the files you can skip this step and go to Step 3
 
 Step 2:
-If you have left the window open from extracting the files you can skip this step
+
 * Head to your Spelunky 2 folder
 * Double click on ```modlunky2.exe``` and wait for the window to open
 
@@ -100,9 +102,6 @@ You can now do the following
 * You can either leave the window running or close it
 * Start the game and enjoy your edited game!
 
-
-## Disclaimer:
-You are strongly discouraged from using any modding tools in your actual online Steam installation as to prevent unlocking achievements, corrupting your savefile and cheating in the leaderboards. You should make a copy of your game somewhere else and install Mr. Goldbergs Steam Emulator in the game directory. (TL;DR: Copy the steam_api64.dll from the zip to the offline game directory and create steam_appid.txt with the text 418530 in it.) Also block the modded installation in your firewall. If you break anything using this tool you get to keep both pieces. Do not report modding related bugs to Blitworks.
 
 
 

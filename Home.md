@@ -51,7 +51,7 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 
 * Make a custom folder and copy the file you want to edit to that custom folder
 
-**Note:** *Do not edit files in the `Extracted` folder directly. Always copy them elsewhere BEFORE edit them. *
+**Note:** *Do not edit files in the `Extracted` folder directly. Always copy them elsewhere BEFORE edit them.*
 * There are many free image editing programs you can use such as: [GIMP](https://www.gimp.org/), [Paint.net](https://www.getpaint.net/), [Pixlr](https://pixlr.com/) or for a paid option you can use [Adobe Photoshop](https://www.adobe.com/uk/products/photoshop.html)
 * For text editing there are also many free programs to use such as: Notepad (comes with Windows anyway), [Notepad++](https://notepad-plus-plus.org/downloads/), [Atom](https://atom.io/)
 *Save the edited file in the custom folder you created earlier

@@ -4,104 +4,80 @@ You are strongly discouraged from using any modding tools in your actual online 
 
 # How to use Modlunky 2
 
-## Create a backup of the Spel2.exe and Savgame.sav just in case
+## Creating a backup of the `Spel2.exe` and `savegame.sav`
 
-Step 1:
+
 * Head to your Spelunky 2 game folder, for me that's in ```C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2```
 
-Note: You can also find your Spelunky 2 folder by right clicking on ```Spelunky 2``` in the Steam client and then heading to ```Manage > Browse Local Files```
+**Note:** *You can also find your Spelunky 2 folder by right clicking on ```Spelunky 2``` in the Steam client and then heading to ```Manage > Browse Local Files```*
 
-Step 2:
-* Now copy the file ```Spel2.exe``` and paste it in a new folder or somewhere safe on your desktop
+* Now copy the file ```Spel2.exe``` and `savegame.sav` and paste it in a new folder or somewhere safe on your desktop
 
-This is just so if anything goes wrong have a copy of the clean .exe file. You can also restore the original .exe by  right clicking on ```Spelunky 2``` in the Steam client and clicking on ```Properties``` then click on the ```Local Files``` tab and then clicking on ```Verify Integrity of Game Files```
+## How to verify the game files
+
+This is just so if anything goes wrong have a copy of the clean .exe file. You can also restore the original .exe by  using the steps below
+
+* Right Click on ```Spelunky 2``` in the Steam client
+* Click on ```Properties```
+* Click on the ```Local Files```
+* Click on```Verify Integrity of Game Files```
 
 ## Downloading Modlunky 2
 
-Step 1: 
 * Head to [Modlunky Releases](http:/https://github.com/spelunky-fyi/modlunky2/releases/ "Modlunky Releases")
-
-Step 2: 
 * Click on the ```modlunky2.exe``` to download it
 
-Note: It may pop with a warning that the file can harm your computer. The file is fine to use and you can just select ```keep``` if using Google Chrome
-
-Step 3:
+Note: *It may pop with a warning that the file can harm your computer. The file is fine to use and you can just select ```keep``` if using Google Chrome*
 * Copy the ```modlunky2.exe``` you just downloaded to the Spelunky 2 folder
 
 ## Extracting with Modlunky 2
 
-Note: This must be done each time Spelunky 2 is updated to not cause any issues or errors when repacking.
+**Note:** *This must be done each time Spelunky 2 is updated as to not cause any issues or errors when repacking.*
 
-Step 1:
-* Head to your Spelunky 2 folder where you have just copied the file to
-
-Step 2:
+* Head to your Spelunky 2 folder where you have just copied `modlunky2.exe`
 * Double click on ```modlunky2.exe``` and wait for the window to pop up
+* Select the `Extract Assets` tab and click on `Spel2.exe`
+* Hit the `Extract` button at the bottom of the window
+* The other window `Modlunky2 Console` will display the message "Extraction complete!" when done
 
-Step 3:
-* Copy the address in the window which should be ```http://127.0.0.1:8040/``` and open it in your browser to see the main Modlunky 2 page
+**Note:** *Do not edit these files directly. Always copy them elsewhere BEFORE edit them. (See "Editing files for repacking" below)*
 
-Note: Keep this window open!
-
-Step 4: 
-* Click on ```Asset Management (Extracting/Repacking)```
-
-Step 5:
-* Under ```Extract Assets``` select ```Spel2.exe``` and then you can hit the ```Extract``` button
-
-Step 6:
-* Wait for it to complete and then you'll see a new folder called ```Mods``` in your Spelunky 2 folder. You can close the window if you wish or keep it open for when you repack
-* You can see the extracted files in ```Mods/Extracted```
-
-Note: Do not edit these files directly. Always copy them BEFORE edit them. (See "Editing files for repacking below)
-
-Info:
+**File location info**
 * Images are in ```Mods/Extracted/Data/Textures/```
 * Level files are in ```Mods/Extracted/Data/Levels```
+* String files are in ```Mods/Extracted```
 
 ## Editing files for repacking
 
-Step 1: 
-* Make a custom folder and copy the file you want to edit from ```Mods/Extracted/Data/``` to that custom folder
+* Make a custom folder and copy the file you want to edit to that custom folder
 
-Note: Never directly edit the files in ```Mods/Extracted/```.
-
-Step 2:
-* For image editing there are many programs you can use such as ```GIMP``` or ```Paint.net``` or even ```Adobe Photoshop```
-
-* For text editing there are also many programs to use such as ```Notepad``` that comes with Windows anyway or can use ```Notepad++``` or any other text editor you wish to use.
-
-Step 3: Save the edited image in the custom folder
+**Note:** *Do not edit files in the `Extracted` folder directly. Always copy them elsewhere BEFORE edit them. *
+* There are many free image editing programs you can use such as: [GIMP](https://www.gimp.org/), [Paint.net](https://www.getpaint.net/), [Pixlr](https://pixlr.com/) or for a paid option you can use [Adobe Photoshop](https://www.adobe.com/uk/products/photoshop.html)
+* For text editing there are also many free programs to use such as: Notepad (comes with Windows anyway), [Notepad++](https://notepad-plus-plus.org/downloads/), [Atom](https://atom.io/]
+*Save the edited file in the custom folder you created earlier
 
 ## Repacking with Modlunky 2
 
-Note: You MUST put the files you edited in ```Mods/Overrides``` otherwise errors will occur.
+Note: You MUST put the files you edited in ```Mods/Overrides/``` or `Mods/Packs/` otherwise errors will occur.
 
-Step 1:
+* Copy/place the file you edited into ```Mods/Overrides/```
 
-* Stick the file you edited in ```Mods/Overrides```
+**Note:** *You can also make a folder in the `Mods/Packs/` folder with the name of your mod which helps with installing single or multiple mods*
+* Head to your Spelunky 2 folder 
 
-If you have left the window open from extracting the files you can skip this step and go to Step 3
+**Note:** *You can find your Spelunky 2 folder by right clicking on ```Spelunky 2``` in the Steam client and then heading to ```Manage > Browse Local Files```*
+* Double click on `modlunky2.exe` to open it
+* Select the `Pack Assets` tab
+* If you have multiple folders in the `Mods/Packs/` folder it may look like [this](https://i.imgur.com/8AOtenr.png)
 
-Step 2:
+**Note:** *If you just have a single file and don't wish to put it in a named folder, you can put it in `Mods/Overrides/`*
+* You can click on one or more of the folders which contain your mods.
 
-* Head to your Spelunky 2 folder
-* Double click on ```modlunky2.exe``` and wait for the window to open
+(Using [this preview image](https://i.imgur.com/8AOtenr.png)) For example if I wanted to install just the `Max 404` mod I can click on that to select it. However if I wanted the `Companion Cube Push Block` mod as well, I can click on it to select it as well.
 
-Note: Keep this window open!
+*This way you can select which mods you wish to repack or not*
+* Then hit the pack button which will then repack your files/mods into the game
+* The other window `Modlunky2 Console` will display the message "Repacking complete!" when done
 
-* Copy the address in the window which should be ```http://127.0.0.1:8040/``` and open it in your browser to see the main Modlunky 2 page
-
-Step 3:
-You can now do the following
-* Click on ```Asset Management (Extracting/Repacking)```
-* Modlunky 2 will detect what files you have placed in the ```Overrides``` folder and display them under ```Repack Assets```
-* Click on ```Repack``` to start the process
-* Wait for the ```Repacking complete!``` message
-* You can either leave the window running or close it
-* Start the game and enjoy your edited game!
-
-
-
+You can now enjoy your modded game simply by starting it through Steam!
 

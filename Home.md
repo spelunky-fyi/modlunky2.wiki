@@ -1,6 +1,21 @@
 ## Disclaimer:
 You are strongly discouraged from using any modding tools in your actual online Steam installation as to prevent unlocking achievements, corrupting your savefile and cheating in the leaderboards. You should make a copy of your game somewhere else and install Mr. Goldbergs Steam Emulator in the game directory. (TL;DR: Copy the steam_api64.dll from the zip to the offline game directory and create steam_appid.txt with the text 418530 in it.) Also block the modded installation in your firewall. If you break anything using this tool you get to keep both pieces. Do not report modding related bugs to Blitworks.
 
+Now that that's out of the way, you **can probably use texture mods online in Steam** just fine.
+
+# Quick Start
+
+To install [Spelunky 2 Mods](https://spelunky.fyi/mods/), you need to:
+  - [Download Modlunky 2](http:/https://github.com/spelunky-fyi/modlunky2/releases/) to the game directory where Spel2.exe is, usually `C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2`
+  - [Verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) to make sure you have the latest, clean version of the game executable
+  - Start `modlunky2.exe` from the game directory
+  - Go to `Extract Assets` tab, select `Spel2.exe` and click `Extract`. **This will take a few minutes and the window may become unresponsive**. Just sit back and wait for the process in the console to finish with `Extraction complete!`
+  - There's a new directory in the game directory called `Mods`. Create a new directory for your mod under `Mods\Packs\` and copy the mod files (.png/.lvl/.txt/.hlsl/.bank) there. If the mod is zipped, extract the zip first
+  - Go to `Pack Assets` tab, select the packs you want to add, click `Pack`. Once again, this will take a while, so wait for the console window to say `Repacking complete!`
+  - Done! Play the game through Steam or Spel2.exe
+  - If you want to get rid of the mods, click `Restore EXE` or verify the files through Steam
+
+If that wasn't clear enough, continue reading!
 
 # How to use Modlunky 2
 
@@ -55,6 +70,10 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 * There are many free image editing programs you can use such as: [GIMP](https://www.gimp.org/), [Paint.net](https://www.getpaint.net/), [Pixlr](https://pixlr.com/) or for a paid option you can use [Adobe Photoshop](https://www.adobe.com/uk/products/photoshop.html)
 * For text editing there are also many free programs to use such as: Notepad (comes with Windows anyway), [Notepad++](https://notepad-plus-plus.org/downloads/), [Atom](https://atom.io/)
 *Save the edited file in the custom folder you created earlier
+
+## Installing mods
+
+Place the mod files to `Spelunky 2/Mods/Packs/Mod name here`. If the mod is in a zip file, extract it first. There should only be .png / .lvl / .txt / .hlsl / .bank files in the directory. Subdirectories don't matter.
 
 ## Repacking with Modlunky 2
 

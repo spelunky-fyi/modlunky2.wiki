@@ -73,6 +73,10 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 * For text editing there are also many free programs to use such as: Notepad (comes with Windows anyway), [Notepad++](https://notepad-plus-plus.org/downloads/), [Atom](https://atom.io/)
 * Save the edited file in the custom folder you created earlier
 
+## Editing sounds
+
+* You can use [Spel2-Soundbank-Tool](https://github.com/MerlinbossDEV/Spel2-Soundbank-Tool) to extract and pack the soundbank.
+
 ## Adding mod packs
 
 * Place the mod files to `Spelunky 2/Mods/Packs/Mod name here`. If the mod is in a zip file, extract it first. There should only be .png / .lvl / .txt / .hlsl / .bank files in the directory. Subdirectories don't matter.

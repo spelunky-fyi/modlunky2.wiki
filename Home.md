@@ -15,7 +15,9 @@ Now that that's out of the way, you **can probably use texture mods online in St
   4. There's a new directory in the game directory called `Mods`. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.bank) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
   5. Go to `Pack Assets` tab (you may need to switch tabs for it to update), select `[x] Packs\Example Mod`, click `Pack`. Once again, this will take a while, so wait for the console window to say `Repacking complete!` Done! Play the game through Steam or Spel2.exe
 
-**```You have to do all of these steps every time the game is updated!```**
+```diff
+! You have to do all of these steps every time the game is updated!
+```
 
 ## Notes
 

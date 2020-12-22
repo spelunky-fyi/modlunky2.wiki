@@ -5,9 +5,10 @@ Now that that's out of the way, you **can probably use texture mods online in St
 
 # Quick Start
 
-[Download Modlunky 2](http:/https://github.com/spelunky-fyi/modlunky2/releases/) to the game directory where Spel2.exe is, usually `C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2`
+[Download modlunky2.exe](http:/https://github.com/spelunky-fyi/modlunky2/releases/) to the game directory where Spel2.exe is, usually `C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2`
 
-To install [Spelunky 2 Mods](https://spelunky.fyi/mods/), you need to:
+## Installing [Spelunky 2 Mods](https://spelunky.fyi/mods/)
+
   1. [Verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) to make sure you have the latest, clean version of the game executable
   2. Start `modlunky2.exe` from the game directory
   3. Go to `Extract Assets` tab, select `Spel2.exe` and click `Extract`. **This will take a few minutes and the window may become unresponsive**. Just sit back and wait for the process in the console to finish with `Extraction complete!`
@@ -16,7 +17,12 @@ To install [Spelunky 2 Mods](https://spelunky.fyi/mods/), you need to:
 
 **```You have to do all of these steps every time the game is updated!```**
 
-If you want to get rid of the mods, click `Restore EXE` or verify the files through Steam. If there hasn't been an update and you're sure you have already extracted this version, you can obviously skip some steps, but it doesn't hurt to do it all if you're not sure. If that wasn't clear enough, continue reading!
+## Notes
+
+  - It is a good idea to copy a backup your savefile.sav from the game directory somewhere save before using mods
+  - If you want to get rid of the mods, click `Restore EXE` or [verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) if you have somehow messed up the local backup
+  - If there hasn't been an update and you're sure you have already extracted this version, you can obviously skip some steps, but it doesn't hurt to do it all if you're not sure
+  - If the quick start wasn't clear enough for you, continue reading!
 
 # How to use Modlunky 2
 

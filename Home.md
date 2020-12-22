@@ -13,11 +13,10 @@ To install [Spelunky 2 Mods](https://spelunky.fyi/mods/), you need to:
   3. Go to `Extract Assets` tab, select `Spel2.exe` and click `Extract`. **This will take a few minutes and the window may become unresponsive**. Just sit back and wait for the process in the console to finish with `Extraction complete!`
   4. There's a new directory in the game directory called `Mods`. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.bank) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
   5. Go to `Pack Assets` tab (you may need to switch tabs for it to update), select `[x] Packs\Example Mod`, click `Pack`. Once again, this will take a while, so wait for the console window to say `Repacking complete!` Done! Play the game through Steam or Spel2.exe
-  6. If you want to get rid of the mods, click `Restore EXE` or verify the files through Steam
 
 **```You have to do all of these steps every time the game is updated!```**
 
-If there hasn't been an update and you're sure you have already extracted this version, you can obviously skip some steps, but it doesn't hurt to do it all if you're not sure. If that wasn't clear enough, continue reading!
+If you want to get rid of the mods, click `Restore EXE` or verify the files through Steam. If there hasn't been an update and you're sure you have already extracted this version, you can obviously skip some steps, but it doesn't hurt to do it all if you're not sure. If that wasn't clear enough, continue reading!
 
 # How to use Modlunky 2
 

@@ -19,7 +19,7 @@ Now that that's out of the way, you **can probably use texture mods online in St
 
 ## Notes
 
-  - It is a good idea to copy a backup of your `savefile.sav` from the game directory somewhere save before using mods
+  - It is a good idea to copy a backup of your `savefile.sav` from the game directory somewhere safe before using mods
   - If you want to get rid of the mods, click `Restore EXE` or [verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) if you have somehow messed up the local backup
   - If there hasn't been an update and you're sure you have already extracted this version, you can obviously skip some steps, but it doesn't hurt to do it all if you're not sure
   - If the quick start wasn't clear enough for you, continue reading!

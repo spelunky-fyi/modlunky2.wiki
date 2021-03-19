@@ -7,7 +7,7 @@ Now that that's out of the way, you **can probably use texture mods online in St
 
   - [Download modlunky2.exe](https://github.com/spelunky-fyi/modlunky2/releases/) to the game directory where Spel2.exe is, usually `C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2`
 
-## Installing [Spelunky 2 Mods](https://spelunky.fyi/mods/)
+## Installing [Spelunky 2 Mods](https://spelunky.fyi/mods/) with Playlunky❤️Modlunky
 
   1. [Verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) to make sure you have the latest, clean version of the game executable
   2. Start `modlunky2.exe` from the game directory. This creates a `Mods/Packs` directory inside.

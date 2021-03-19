@@ -14,6 +14,7 @@ Now that that's out of the way, you **can probably use texture mods online in St
   3. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.wav/main.lua/...) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
   4. Go to the `Playlunky` tab and in the `Version` box, select the newest version and click `Download`, then select your mods `[x] Packs\Example Mod`, click `Play`! First launch will take some time, but you should be playing your mods soon enough.
   5. Refer to the [Playlunky guide](https://github.com/spelunky-fyi/Playlunky/wiki) for additional information.
+  6. If you want to play without mods, just launch the game normally through Steam.
 
 ## Packing assets (Deprecated, DON'T DO THIS!)
 

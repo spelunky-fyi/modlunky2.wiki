@@ -9,6 +9,13 @@ Now that that's out of the way, you **can probably use texture mods online in St
 
 ## Installing [Spelunky 2 Mods](https://spelunky.fyi/mods/)
 
+  1. [Verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) to make sure you have the latest, clean version of the game executable
+  2. Start `modlunky2.exe` from the game directory. This creates a `Mods/Packs` directory inside.
+  3. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.wav/main.lua/...) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
+  4. Go to the `Playlunky` tab and in the `Version` box, select the newest version and click `Download`, then select your mods `[x] Packs\Example Mod`, click `Play`!. First launch will take some time, but you should be playing your mods soon enough.
+
+## Packing assets (Deprecated, DON'T DO THIS!)
+
 ```diff
 - You have to do all of these steps every time the game is updated!
 ```
@@ -18,6 +25,7 @@ Now that that's out of the way, you **can probably use texture mods online in St
   3. Go to `Extract Assets` tab, select `Spel2.exe` and click `Extract`. **This will take a few minutes and the window may become unresponsive**. Just sit back and wait for the process in the console to finish with `Extraction complete!`
   4. There's a new directory in the game directory called `Mods`. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.bank) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
   5. Go to `Pack Assets` tab (you may need to switch tabs for it to update), select `[x] Packs\Example Mod`, click `Pack`. Once again, this will take a while, so wait for the console window to say `Repacking complete!` Done! Play the game through Steam or Spel2.exe
+
 
 ## Notes
 

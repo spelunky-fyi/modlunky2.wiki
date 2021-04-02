@@ -92,7 +92,8 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 
 ## Editing sounds
 
-* You can use [Spel2-Soundbank-Tool](https://github.com/MerlinbossDEV/Spel2-Soundbank-Tool) to extract and pack the soundbank.
+* You can extract the `ogg` and `wav` files from the soundbank while extracting with Modlunky2
+* You can load loose audio files with Playlunky (usable via Modlunky2 via the Playlunky tab)
 
 ## Adding mod packs
 

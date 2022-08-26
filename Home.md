@@ -16,19 +16,6 @@ Now that that's out of the way, you **can probably use texture mods online in St
   5. Refer to the [Playlunky guide](https://github.com/spelunky-fyi/Playlunky/wiki) for additional information.
   6. If you want to play without mods, just launch the game normally through Steam.
 
-## Packing assets (Deprecated, DON'T DO THIS!)
-
-```diff
-- You have to do all of these steps every time the game is updated!
-```
-
-  1. [Verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) to make sure you have the latest, clean version of the game executable
-  2. Start `modlunky2.exe` from the game directory
-  3. Go to `Extract Assets` tab, select `Spel2.exe` and click `Extract`. **This will take a few minutes**. Just sit back and wait for the process in the console to finish with `Extraction complete!`
-  4. There's a new directory in the game directory called `Mods`. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.bank) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
-  5. Go to `Pack Assets` tab (you may need to switch tabs for it to update), select `[x] Packs\Example Mod`, click `Pack`. Once again, this will take a while, so wait for the console window to say `Repacking complete!` Done! Play the game through Steam or Spel2.exe
-
-
 ## Notes
 
   - It is a good idea to copy a backup of your `savefile.sav` from the game directory somewhere safe before using mods
@@ -66,7 +53,7 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 
 ## Extracting with Modlunky 2
 
-**Note:** *This must be done each time Spelunky 2 is updated as to not cause any issues or errors when repacking.*
+**Note:** *This should be done each time Spelunky 2 is updated to make sure you have the newest assets.*
 
 * Head to your Spelunky 2 folder where you have just copied `modlunky2.exe`
 * Double click on ```modlunky2.exe``` and wait for the window to pop up
@@ -75,7 +62,7 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 * Hit the `Extract` button at the bottom of the window
 * The other window `Modlunky2 Console` will display the message "Extraction complete!" when done
 
-**Note:** *Do not edit these files directly. Always copy them elsewhere BEFORE editing them. (See "Editing files for repacking" below)*
+**Note:** *Do not edit these files directly. Always copy them elsewhere BEFORE editing them.*
 
 **File location info**
 * Images are in ```Mods/Extracted/Data/Textures/```
@@ -83,7 +70,7 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 * Level files are in ```Mods/Extracted/Data/Levels```
 * String files are in ```Mods/Extracted```
 
-## Editing files for repacking
+## Editing files for Playlunky
 
 * Make a custom folder inside `Mods/Packs` and copy the file you want to edit to that custom folder
 
@@ -101,28 +88,4 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 
 * Place the mod files to `Spelunky 2/Mods/Packs/Mod name here`. If the mod is in a zip file, extract it first. There should only be .png / .lvl / .txt / .hlsl / .bank files in the directory. Subdirectories don't matter.
 
-## Repacking with Modlunky 2
-
-Note: You MUST put the files you edited in ```Mods/Overrides/``` or `Mods/Packs/` otherwise errors will occur.
-
-* Copy/place the file you edited into ```Mods/Overrides/```
-
-**Note:** *You can also make a folder in the `Mods/Packs/` folder with the name of your mod which helps with installing single or multiple mods*
-* Head to your Spelunky 2 folder 
-
-**Note:** *You can find your Spelunky 2 folder by right clicking on ```Spelunky 2``` in the Steam client and then heading to ```Manage > Browse Local Files```*
-* Double click on `modlunky2.exe` to open it
-* Select the `Pack Assets` tab
-* If you have multiple folders in the `Mods/Packs/` folder it may look like [this](https://i.imgur.com/8AOtenr.png)
-
-**Note:** *If you just have a single file and don't wish to put it in a named folder, you can put it in `Mods/Overrides/`*
-* You can click on one or more of the folders which contain your mods.
-
-(Using [this preview image](https://i.imgur.com/8AOtenr.png)) For example if I wanted to install just the `Max 404` mod I can click on that to select it. However if I wanted the `Companion Cube Push Block` mod as well, I can click on it to select it as well.
-
-*This way you can select which mods you wish to repack or not*
-* Then hit the pack button which will then repack your files/mods into the game
-* The other window `Modlunky2 Console` will display the message "Repacking complete!" when done
-
-You can now enjoy your modded game simply by starting it through Steam!
 

@@ -71,19 +71,21 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 * Head to your Spelunky 2 folder where you have just copied `modlunky2.exe`
 * Double click on ```modlunky2.exe``` and wait for the window to pop up
 * Select the `Extract Assets` tab and click on `Spel2.exe`
+* Make sure the `Generate Entity Sheets` and `Generate String Hashes` boxes are ticked on the right
 * Hit the `Extract` button at the bottom of the window
 * The other window `Modlunky2 Console` will display the message "Extraction complete!" when done
 
-**Note:** *Do not edit these files directly. Always copy them elsewhere BEFORE edit them. (See "Editing files for repacking" below)*
+**Note:** *Do not edit these files directly. Always copy them elsewhere BEFORE editing them. (See "Editing files for repacking" below)*
 
 **File location info**
 * Images are in ```Mods/Extracted/Data/Textures/```
+* Entity Images are in ```Mods/Extracted/Data/Textures/Entities```, always use those if possible
 * Level files are in ```Mods/Extracted/Data/Levels```
 * String files are in ```Mods/Extracted```
 
 ## Editing files for repacking
 
-* Make a custom folder and copy the file you want to edit to that custom folder
+* Make a custom folder inside `Mods/Packs` and copy the file you want to edit to that custom folder
 
 **Note:** *Do not edit files in the `Extracted` folder directly. Always copy them elsewhere BEFORE edit them.*
 * There are many free image editing programs you can use such as: [GIMP](https://www.gimp.org/), [Paint.net](https://www.getpaint.net/), [Pixlr](https://pixlr.com/) or for a paid option you can use [Adobe Photoshop](https://www.adobe.com/uk/products/photoshop.html)

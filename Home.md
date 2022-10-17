@@ -1,4 +1,6 @@
 ## Disclaimer
+> :warning: Spelunky 2 doesn't officially support modding. Do not report modding related bugs to Blitworks.
+
 You are strongly discouraged from using any modding tools in your actual online Steam installation as to prevent unlocking achievements, corrupting your savefile and cheating in the leaderboards. You should make a copy of your game somewhere else and install [Mr. Goldbergs Steam Emulator](https://mr_goldberg.gitlab.io/goldberg_emulator/) in the game directory. (TL;DR: Copy the steam_api64.dll from the zip to the offline game directory and create steam_appid.txt with the text `418530` in it.) Also block the modded installation in your firewall. If you break anything using this tool you get to keep both pieces. Do not report modding related bugs to Blitworks.
 
 Now that that's out of the way, you **can probably use texture mods online in Steam** just fine.

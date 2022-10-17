@@ -5,16 +5,38 @@ Now that that's out of the way, you **can probably use texture mods online in St
 
 # Quick Start
 
-  - [Download modlunky2.exe](https://github.com/spelunky-fyi/modlunky2/releases/) to the game directory where Spel2.exe is, usually `C:\Program Files (x86)\Steam\SteamApps\common\Spelunky 2`
+  1. [Download modlunky2.exe](https://github.com/spelunky-fyi/modlunky2/releases/)
+  1. Start `modlunky2.exe`
+  1. If Spelunky 2 isn't in the default Steam folder, use the "Settings" tab to tell Modlunky 2 where it's installed
+  1. Consider [installing some mods](https://github.com/spelunky-fyi/modlunky2/wiki#installing-mods)
+  1. Click the "Play!" button to start the game
+    * If you have no mods enabled, the game will look totally normal
+    * Enable/disable a mod via the checkbox next to its name
 
-## Installing [Spelunky 2 Mods](https://spelunky.fyi/mods/) with Playlunky❤️Modlunky
+**Note:** Only the Steam version is supported. If you installed it via X-Box Game Pass or Microsoft Store, it won't work
 
-  1. [Verify game files in Steam](https://steamredirect.herokuapp.com/validate/418530) to make sure you have the latest, clean version of the game executable
-  2. Start `modlunky2.exe` from the game directory. This creates a `Mods\Packs` directory inside.
-  3. Create a new directory `Mods\Packs\Example Mod` for your mod and copy the mod files (.png/.lvl/.txt/.hlsl/.wav/main.lua/...) there. If the mod is zipped, extract the zip first. Subdirectories inside the mod directory don't matter. For example, a simple character mod file structure could look like `Spelunky 2\Mods\Packs\Example Mod\char_yellow.png`
-  4. Go to the `Playlunky` tab and in the `Version` box, select the newest version and click `Download`, then select your mods `[x] Packs\Example Mod`, click `Play`! First launch will take some time, but you should be playing your mods soon enough.
-  5. Refer to the [Playlunky guide](https://github.com/spelunky-fyi/Playlunky/wiki) for additional information.
-  6. If you want to play without mods, just launch the game normally through Steam.
+## Installing mods
+
+### Via Spelunky.fyi
+
+This takes some setup, but is very convenient after that.
+1. Go to your [Settings page](https://spelunky.fyi/accounts/settings/). If you don't already have an account, you'll need to make one
+1. "Click to reveal" your API token. Copy it
+1. Open the "Settings" tab in Modlunky 2
+1. Click "Update Token". Paste the API in the dialog, click OK
+
+If you're signed in while [browsing mods](https://spelunky.fyi/mods/), on each mod's page, there will be an "Install Latest" button. With Modlunky 2 running, you can just click that. 
+
+### Via Install Mods tab
+
+With the "Install Mods" tab, you can either:
+* Enter an install code from [https://spelunky.fyi/](Spelunky.fyi) and click "Install"
+  * This will automatically download the mod
+* Install a file you downloaded using the "Local Installation" buttons
+
+### Manual Installation
+
+* Place the mod files to `Spelunky 2/Mods/Packs/Mod name here`. If the mod is in a zip file, extract it first. There should only be .png / .lvl / .txt / .hlsl / .bank files in the directory. Subdirectories don't matter.
 
 ## Notes
 
@@ -83,9 +105,3 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 
 * You can extract the `ogg` and `wav` files from the soundbank while extracting with Modlunky2
 * You can load loose audio files with Playlunky (usable via Modlunky2 via the Playlunky tab)
-
-## Adding mod packs
-
-* Place the mod files to `Spelunky 2/Mods/Packs/Mod name here`. If the mod is in a zip file, extract it first. There should only be .png / .lvl / .txt / .hlsl / .bank files in the directory. Subdirectories don't matter.
-
-

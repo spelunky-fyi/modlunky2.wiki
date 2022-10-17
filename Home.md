@@ -32,7 +32,7 @@ If you're signed in while [browsing mods](https://spelunky.fyi/mods/), on each m
 ### Via Install Mods tab
 
 With the "Install Mods" tab, you can either:
-* Enter an install code from [https://spelunky.fyi/](Spelunky.fyi) and click "Install"
+* Enter an install code from [spelunky.fyi](https://spelunky.fyi/), and click "Install"
   * This will automatically download the mod
 * Install a file you downloaded using the "Local Installation" buttons
 

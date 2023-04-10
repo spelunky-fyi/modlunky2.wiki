@@ -10,7 +10,7 @@ Now that that's out of the way, you **can probably use texture mods online in St
   1. [Download modlunky2.exe](https://github.com/spelunky-fyi/modlunky2/releases/)
   1. Start `modlunky2.exe`
   1. If Spelunky 2 isn't in the default Steam folder, use the "Settings" tab to tell Modlunky 2 where it's installed
-  1. Consider [installing some mods](https://github.com/spelunky-fyi/modlunky2/wiki#installing-mods)
+  1. Consider [installing some mods](https://github.com/spelunky-fyi/modlunky2/wiki#installing-mods), and enabling them (check the checkbox)
   1. Click the "Play!" button to start the game
     * If you have no mods enabled, the game will look totally normal
     * Enable/disable a mod via the checkbox next to its name

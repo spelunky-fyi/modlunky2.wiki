@@ -107,3 +107,40 @@ Note: *It may pop with a warning that the file can harm your computer. The file 
 
 * You can extract the `ogg` and `wav` files from the soundbank while extracting with Modlunky2
 * You can load loose audio files with Playlunky (usable via Modlunky2 via the Playlunky tab)
+
+## Launching Playlunky directly
+To bypass Modlunky 2 and launch the game with Playlunky directly:
+
+### On Windows
+
+1. Open Modlunky 2 and navigate to the **Playlunky** tab
+2. Navigate to the **Options** section
+3. Check the **"Desktop Shortcut"** option
+4. This will create a shortcut on your desktop that launches Playlunky directly
+
+### On Steam Deck
+
+1. Create a new script called `playlunky.sh` with the following content:
+
+```bash
+#!/bin/bash
+
+export STEAM_COMPAT_DATA_PATH="/home/deck/.local/share/Steam/steamapps/compatdata/418530"
+export STEAM_COMPAT_CLIENT_INSTALL_PATH="/home/deck/.local/share/Steam"
+PROTON_PATH="/home/deck/.local/share/Steam/steamapps/common/Proton - Experimental"
+
+cd "/home/deck/.local/share/Steam/steamapps/compatdata/418530/pfx/drive_c/users/steamuser/AppData/Local/spelunky.fyi/modlunky2/playlunky/nightly"
+
+"$PROTON_PATH/proton" run playlunky_launcher.exe --exe_dir="/home/deck/.local/share/Steam/steamapps/common/Spelunky 2"
+```
+
+2. Make the script executable by running this command in the terminal:
+```bash
+chmod +x playlunky.sh
+```
+
+3. Add the script to Steam as a non-Steam game
+    1. Go to Steam > Setting > Library > Add a Non-Steam Game
+    2. Browse and select the `playlunky.sh` script
+
+**Note**: Adjust the file paths if your Spelunky 2 or Proton installation locations differ.
